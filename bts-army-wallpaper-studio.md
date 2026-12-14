@@ -285,7 +285,7 @@ Please review this page from time to time. Continuing to use the App after a cha
 If you have any questions, concerns or requests about this Privacy Policy or your privacy, please contact us:
 
 - **Developer:** Ganeshify
-- **Email:** [ganeshify6420@gmail.com](mailto:ganeshify6420@gmail.com)
+- **Email:** ganeshify6420@gmail.com
 
 We aim to reply within a reasonable time.
 

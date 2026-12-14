@@ -249,7 +249,7 @@ Any dispute arising from these Terms or the App will be subject to the exclusive
 If you have any questions about these Terms, or want to report content or a rights issue, please contact us:
 
 - **Developer:** Ganeshify
-- **Email:** [ganeshify6420@gmail.com](mailto:ganeshify6420@gmail.com)
+- **Email:** ganeshify6420@gmail.com
 
 ---
 

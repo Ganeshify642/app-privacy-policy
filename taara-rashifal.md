@@ -119,7 +119,7 @@ The App uses these Android permissions:
 
 - **Internet and network state:** to load readings, reports and ads
 - **Notifications:** only for the daily rashifal notification, if you turn it on. Notifications are created on your device.
-- **Run at startup, vibrate and wake lock:** so notifications and the App's supporting services work reliably, including after a restart
+- **Run at startup, vibrate, wake lock and foreground service:** so notifications and the App's supporting services work reliably, including after a restart
 - **Billing:** for optional report purchases
 - **Advertising ID and Android ad services:** used by Google AdMob, as described in section 6
 

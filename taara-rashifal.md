@@ -79,7 +79,7 @@ The App does not request your device's location. You choose your panchang city a
 The App is free and supported by ads from **Google AdMob**. It can show:
 
 - **Banner ads**, at the bottom of screens and inside longer pages
-- **Interstitial ads**, full-screen ads that may appear when you close a page or move between tabs
+- **Rewarded interstitial ads**, full-screen ads that may appear when you close a page or move between tabs. Watching one to the end gives a small reward in the App.
 - **App open ads**, full-screen ads that may appear when you return to the App
 - **Rewarded ads**, which you may choose to watch to earn credits or unlock a feature
 

@@ -94,7 +94,7 @@ Reports can also be bought as optional one-time purchases. They are not subscrip
 
 ## 10. Advertisements
 
-The App is supported by ads from **Google AdMob**, including banner, interstitial, app open and rewarded ads. Some are full-screen.
+The App is supported by ads from **Google AdMob**, including banner, rewarded interstitial, app open and rewarded ads. Some are full-screen.
 
 - Ads are supplied by Google and its advertisers. We are not responsible for advertisers' products, services or claims.
 - If a rewarded ad is closed early, the reward may not be given.
